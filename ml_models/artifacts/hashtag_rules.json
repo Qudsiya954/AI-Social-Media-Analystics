@@ -1,0 +1,4274 @@
+[
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "2020alienwaregames",
+    "consequent_hashtag": "outplayed",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 55.667
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "outplayed",
+    "consequent_hashtag": "2020alienwaregames",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 55.667
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "2020alienwaregames",
+    "consequent_hashtag": "leagueoflegends",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 15.182
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "outplayed",
+    "consequent_hashtag": "leagueoflegends",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 15.182
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "twitchstreamer",
+    "consequent_hashtag": "twitch",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 13.917
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "callofdutymodernwarfare",
+    "consequent_hashtag": "callofduty",
+    "support_score": 0.017964,
+    "confidence_score": 1.0,
+    "lift_score": 12.846
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "modernwarfare",
+    "consequent_hashtag": "callofduty",
+    "support_score": 0.035928,
+    "confidence_score": 0.75,
+    "lift_score": 9.635
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "warcraft",
+    "consequent_hashtag": "worldofwarcraft",
+    "support_score": 0.017964,
+    "confidence_score": 0.75,
+    "lift_score": 31.312
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "worldofwarcraft",
+    "consequent_hashtag": "warcraft",
+    "support_score": 0.017964,
+    "confidence_score": 0.75,
+    "lift_score": 31.312
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "gamer",
+    "consequent_hashtag": "gaming",
+    "support_score": 0.017964,
+    "confidence_score": 0.75,
+    "lift_score": 12.525
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "warzone",
+    "consequent_hashtag": "callofduty",
+    "support_score": 0.02994,
+    "confidence_score": 0.714286,
+    "lift_score": 9.176
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xboxshare",
+    "consequent_hashtag": "apexlegends",
+    "support_score": 0.02994,
+    "confidence_score": 0.625,
+    "lift_score": 8.029
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "pubgmobile",
+    "consequent_hashtag": "pubg",
+    "support_score": 0.017964,
+    "confidence_score": 0.6,
+    "lift_score": 20.04
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "pubg",
+    "consequent_hashtag": "pubgmobile",
+    "support_score": 0.017964,
+    "confidence_score": 0.6,
+    "lift_score": 20.04
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "ps5",
+    "consequent_hashtag": "xboxseriesx",
+    "support_score": 0.017964,
+    "confidence_score": 0.6,
+    "lift_score": 10.02
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xboxone",
+    "consequent_hashtag": "xbox",
+    "support_score": 0.017964,
+    "confidence_score": 0.6,
+    "lift_score": 10.02
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xboxseriesx",
+    "consequent_hashtag": "xbox",
+    "support_score": 0.02994,
+    "confidence_score": 0.5,
+    "lift_score": 8.35
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xbox",
+    "consequent_hashtag": "xboxseriesx",
+    "support_score": 0.02994,
+    "confidence_score": 0.5,
+    "lift_score": 8.35
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "callofduty",
+    "consequent_hashtag": "modernwarfare",
+    "support_score": 0.035928,
+    "confidence_score": 0.461538,
+    "lift_score": 9.635
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "warzone",
+    "consequent_hashtag": "modernwarfare",
+    "support_score": 0.017964,
+    "confidence_score": 0.428571,
+    "lift_score": 8.946
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xbox",
+    "consequent_hashtag": "callofduty",
+    "support_score": 0.023952,
+    "confidence_score": 0.4,
+    "lift_score": 5.138
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "callofduty",
+    "consequent_hashtag": "warzone",
+    "support_score": 0.02994,
+    "confidence_score": 0.384615,
+    "lift_score": 9.176
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "apexlegends",
+    "consequent_hashtag": "xboxshare",
+    "support_score": 0.02994,
+    "confidence_score": 0.384615,
+    "lift_score": 8.029
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "modernwarfare",
+    "consequent_hashtag": "warzone",
+    "support_score": 0.017964,
+    "confidence_score": 0.375,
+    "lift_score": 8.946
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "callofduty",
+    "consequent_hashtag": "xbox",
+    "support_score": 0.023952,
+    "confidence_score": 0.307692,
+    "lift_score": 5.138
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "gaming",
+    "consequent_hashtag": "gamer",
+    "support_score": 0.017964,
+    "confidence_score": 0.3,
+    "lift_score": 12.525
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xboxseriesx",
+    "consequent_hashtag": "ps5",
+    "support_score": 0.017964,
+    "confidence_score": 0.3,
+    "lift_score": 10.02
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "xbox",
+    "consequent_hashtag": "xboxone",
+    "support_score": 0.017964,
+    "confidence_score": 0.3,
+    "lift_score": 10.02
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "gaming",
+    "consequent_hashtag": "apexlegends",
+    "support_score": 0.017964,
+    "confidence_score": 0.3,
+    "lift_score": 3.854
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "leagueoflegends",
+    "consequent_hashtag": "2020alienwaregames",
+    "support_score": 0.017964,
+    "confidence_score": 0.272727,
+    "lift_score": 15.182
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "leagueoflegends",
+    "consequent_hashtag": "outplayed",
+    "support_score": 0.017964,
+    "confidence_score": 0.272727,
+    "lift_score": 15.182
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "twitch",
+    "consequent_hashtag": "twitchstreamer",
+    "support_score": 0.017964,
+    "confidence_score": 0.25,
+    "lift_score": 13.917
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "callofduty",
+    "consequent_hashtag": "callofdutymodernwarfare",
+    "support_score": 0.017964,
+    "confidence_score": 0.230769,
+    "lift_score": 12.846
+  },
+  {
+    "platform": "twitter",
+    "antecedent_hashtag": "apexlegends",
+    "consequent_hashtag": "gaming",
+    "support_score": 0.017964,
+    "confidence_score": 0.230769,
+    "lift_score": 3.854
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eqapplied",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.016899,
+    "confidence_score": 1.0,
+    "lift_score": 51.403
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountantlove",
+    "consequent_hashtag": "cpalove",
+    "support_score": 0.010964,
+    "confidence_score": 1.0,
+    "lift_score": 80.338
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speakerlife",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.008656,
+    "confidence_score": 1.0,
+    "lift_score": 8.946
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wearable",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.007584,
+    "confidence_score": 1.0,
+    "lift_score": 8.946
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "roundtable",
+    "consequent_hashtag": "mentoring",
+    "support_score": 0.00577,
+    "confidence_score": 1.0,
+    "lift_score": 75.819
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fixedincome",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005441,
+    "confidence_score": 1.0,
+    "lift_score": 11.553
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "studio",
+    "consequent_hashtag": "youtube",
+    "support_score": 0.004287,
+    "confidence_score": 1.0,
+    "lift_score": 170.859
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "studio",
+    "consequent_hashtag": "video",
+    "support_score": 0.004287,
+    "confidence_score": 1.0,
+    "lift_score": 98.626
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "studio",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.004287,
+    "confidence_score": 1.0,
+    "lift_score": 13.2
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "studio",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.004287,
+    "confidence_score": 1.0,
+    "lift_score": 11.975
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "studio",
+    "consequent_hashtag": "future",
+    "support_score": 0.004287,
+    "confidence_score": 1.0,
+    "lift_score": 11.369
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investmentmanagement",
+    "consequent_hashtag": "markets",
+    "support_score": 0.013189,
+    "confidence_score": 0.993789,
+    "lift_score": 11.482
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "themedicalfuturist",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.075262,
+    "confidence_score": 0.993471,
+    "lift_score": 8.888
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fromchancetochoice",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.032809,
+    "confidence_score": 0.992519,
+    "lift_score": 8.879
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wearable",
+    "consequent_hashtag": "health",
+    "support_score": 0.007501,
+    "confidence_score": 0.98913,
+    "lift_score": 23.855
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "assetallocation",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005605,
+    "confidence_score": 0.985507,
+    "lift_score": 11.386
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "selloff",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004864,
+    "confidence_score": 0.983333,
+    "lift_score": 11.361
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fromchancetochoice",
+    "consequent_hashtag": "technology",
+    "support_score": 0.032479,
+    "confidence_score": 0.982544,
+    "lift_score": 8.125
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "taxseason",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.004451,
+    "confidence_score": 0.981818,
+    "lift_score": 18.324
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speakerlife",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.008491,
+    "confidence_score": 0.980952,
+    "lift_score": 12.949
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speakerlife",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.008491,
+    "confidence_score": 0.980952,
+    "lift_score": 11.747
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speakerlife",
+    "consequent_hashtag": "future",
+    "support_score": 0.008491,
+    "confidence_score": 0.980952,
+    "lift_score": 11.153
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speakerlife",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.008491,
+    "confidence_score": 0.980952,
+    "lift_score": 8.995
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "equities",
+    "consequent_hashtag": "markets",
+    "support_score": 0.022669,
+    "confidence_score": 0.978648,
+    "lift_score": 11.307
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ebook",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.010964,
+    "confidence_score": 0.977941,
+    "lift_score": 8.749
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthy",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.016899,
+    "confidence_score": 0.97619,
+    "lift_score": 8.733
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "businessintelligence",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.010139,
+    "confidence_score": 0.97619,
+    "lift_score": 11.914
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wages",
+    "consequent_hashtag": "jobs",
+    "support_score": 0.003215,
+    "confidence_score": 0.975,
+    "lift_score": 55.27
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "volatility",
+    "consequent_hashtag": "markets",
+    "support_score": 0.012365,
+    "confidence_score": 0.974026,
+    "lift_score": 11.253
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fromchancetochoice",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.032149,
+    "confidence_score": 0.972569,
+    "lift_score": 8.918
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthy",
+    "consequent_hashtag": "health",
+    "support_score": 0.016816,
+    "confidence_score": 0.971429,
+    "lift_score": 23.428
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "assetallocation",
+    "consequent_hashtag": "equities",
+    "support_score": 0.005523,
+    "confidence_score": 0.971014,
+    "lift_score": 41.919
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "assetallocation",
+    "consequent_hashtag": "investing",
+    "support_score": 0.005523,
+    "confidence_score": 0.971014,
+    "lift_score": 21.301
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "yields",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005523,
+    "confidence_score": 0.971014,
+    "lift_score": 11.218
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "medicine",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.081032,
+    "confidence_score": 0.970385,
+    "lift_score": 8.681
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "themedicalfuturist",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.073448,
+    "confidence_score": 0.969532,
+    "lift_score": 8.89
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "read",
+    "consequent_hashtag": "technology",
+    "support_score": 0.013107,
+    "confidence_score": 0.969512,
+    "lift_score": 8.017
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpafirm",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.012447,
+    "confidence_score": 0.967949,
+    "lift_score": 18.065
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wearable",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.007337,
+    "confidence_score": 0.967391,
+    "lift_score": 11.585
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wearable",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.007337,
+    "confidence_score": 0.967391,
+    "lift_score": 8.87
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eqapplied",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.016322,
+    "confidence_score": 0.965854,
+    "lift_score": 11.787
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "estatemanagement",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.004616,
+    "confidence_score": 0.965517,
+    "lift_score": 134.629
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "medicine",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.08062,
+    "confidence_score": 0.965449,
+    "lift_score": 8.853
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "deeplearning",
+    "consequent_hashtag": "artificialintelligence",
+    "support_score": 0.008985,
+    "confidence_score": 0.964602,
+    "lift_score": 44.493
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "deeplearning",
+    "consequent_hashtag": "technology",
+    "support_score": 0.008985,
+    "confidence_score": 0.964602,
+    "lift_score": 7.977
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "themedicalfuturist",
+    "consequent_hashtag": "future",
+    "support_score": 0.073036,
+    "confidence_score": 0.964091,
+    "lift_score": 10.961
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "themedicalfuturist",
+    "consequent_hashtag": "technology",
+    "support_score": 0.073036,
+    "confidence_score": 0.964091,
+    "lift_score": 7.972
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "read",
+    "consequent_hashtag": "reading",
+    "support_score": 0.013024,
+    "confidence_score": 0.963415,
+    "lift_score": 67.556
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "read",
+    "consequent_hashtag": "book",
+    "support_score": 0.013024,
+    "confidence_score": 0.963415,
+    "lift_score": 64.57
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "read",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.013024,
+    "confidence_score": 0.963415,
+    "lift_score": 12.717
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "read",
+    "consequent_hashtag": "future",
+    "support_score": 0.013024,
+    "confidence_score": 0.963415,
+    "lift_score": 10.953
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "businessintelligence",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.009974,
+    "confidence_score": 0.960317,
+    "lift_score": 69.343
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "businessintelligence",
+    "consequent_hashtag": "management",
+    "support_score": 0.009974,
+    "confidence_score": 0.960317,
+    "lift_score": 40.876
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fromchancetochoice",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.031737,
+    "confidence_score": 0.9601,
+    "lift_score": 12.674
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reading",
+    "consequent_hashtag": "book",
+    "support_score": 0.013684,
+    "confidence_score": 0.959538,
+    "lift_score": 64.31
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.01863,
+    "confidence_score": 0.957627,
+    "lift_score": 44.853
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.01863,
+    "confidence_score": 0.957627,
+    "lift_score": 11.687
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fromchancetochoice",
+    "consequent_hashtag": "future",
+    "support_score": 0.031654,
+    "confidence_score": 0.957606,
+    "lift_score": 10.887
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bots",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.005523,
+    "confidence_score": 0.957143,
+    "lift_score": 17.863
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wearable",
+    "consequent_hashtag": "healthy",
+    "support_score": 0.007254,
+    "confidence_score": 0.956522,
+    "lift_score": 55.255
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialstability",
+    "consequent_hashtag": "indianbanking",
+    "support_score": 0.005441,
+    "confidence_score": 0.956522,
+    "lift_score": 161.161
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "softskills",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.005441,
+    "confidence_score": 0.956522,
+    "lift_score": 11.674
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitymanagement",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.005358,
+    "confidence_score": 0.955882,
+    "lift_score": 154.611
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "deeplearning",
+    "consequent_hashtag": "machinelearning",
+    "support_score": 0.008903,
+    "confidence_score": 0.955752,
+    "lift_score": 71.13
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eq",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.005276,
+    "confidence_score": 0.955224,
+    "lift_score": 11.658
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "growthmindset",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.003462,
+    "confidence_score": 0.954545,
+    "lift_score": 11.649
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "liquidity",
+    "consequent_hashtag": "markets",
+    "support_score": 0.003462,
+    "confidence_score": 0.954545,
+    "lift_score": 11.028
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bonds",
+    "consequent_hashtag": "markets",
+    "support_score": 0.025389,
+    "confidence_score": 0.95356,
+    "lift_score": 11.017
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "tax",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.008326,
+    "confidence_score": 0.95283,
+    "lift_score": 17.783
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthy",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.016487,
+    "confidence_score": 0.952381,
+    "lift_score": 11.405
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthy",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.016487,
+    "confidence_score": 0.952381,
+    "lift_score": 8.733
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "businessintelligence",
+    "consequent_hashtag": "careers",
+    "support_score": 0.009892,
+    "confidence_score": 0.952381,
+    "lift_score": 70.447
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speaker",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.009892,
+    "confidence_score": 0.952381,
+    "lift_score": 8.52
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eqapplied",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.016075,
+    "confidence_score": 0.95122,
+    "lift_score": 44.553
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eqapplied",
+    "consequent_hashtag": "management",
+    "support_score": 0.016075,
+    "confidence_score": 0.95122,
+    "lift_score": 40.489
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "monetarypolicy",
+    "consequent_hashtag": "markets",
+    "support_score": 0.007914,
+    "confidence_score": 0.950495,
+    "lift_score": 10.981
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "estatemanagement",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.004534,
+    "confidence_score": 0.948276,
+    "lift_score": 103.635
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "futureofhealthcare",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.004534,
+    "confidence_score": 0.948276,
+    "lift_score": 8.483
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "deeplearning",
+    "consequent_hashtag": "ai",
+    "support_score": 0.00882,
+    "confidence_score": 0.946903,
+    "lift_score": 23.159
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "deeplearning",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.00882,
+    "confidence_score": 0.946903,
+    "lift_score": 8.682
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "employment",
+    "consequent_hashtag": "jobs",
+    "support_score": 0.011376,
+    "confidence_score": 0.945205,
+    "lift_score": 53.581
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "consequent_hashtag": "management",
+    "support_score": 0.018383,
+    "confidence_score": 0.944915,
+    "lift_score": 40.22
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "businessintelligence",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.00981,
+    "confidence_score": 0.944444,
+    "lift_score": 48.547
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "themedicalfuturist",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.07147,
+    "confidence_score": 0.943417,
+    "lift_score": 11.298
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountingfirm",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.00915,
+    "confidence_score": 0.940678,
+    "lift_score": 17.556
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpa",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.025967,
+    "confidence_score": 0.940299,
+    "lift_score": 17.549
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountantlove",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.010304,
+    "confidence_score": 0.93985,
+    "lift_score": 17.54
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fixedincome",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.005111,
+    "confidence_score": 0.939394,
+    "lift_score": 35.281
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accounting",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.012612,
+    "confidence_score": 0.93865,
+    "lift_score": 17.518
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloudaccounting",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.006183,
+    "confidence_score": 0.9375,
+    "lift_score": 17.497
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speaker",
+    "consequent_hashtag": "future",
+    "support_score": 0.009727,
+    "confidence_score": 0.936508,
+    "lift_score": 10.647
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speaker",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.009727,
+    "confidence_score": 0.936508,
+    "lift_score": 8.587
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reading",
+    "consequent_hashtag": "future",
+    "support_score": 0.013354,
+    "confidence_score": 0.936416,
+    "lift_score": 10.646
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reading",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.013354,
+    "confidence_score": 0.936416,
+    "lift_score": 8.377
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ebook",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.010469,
+    "confidence_score": 0.933824,
+    "lift_score": 8.563
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpalove",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.011623,
+    "confidence_score": 0.933775,
+    "lift_score": 17.427
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "future",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.082104,
+    "confidence_score": 0.933458,
+    "lift_score": 8.351
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid_19",
+    "consequent_hashtag": "covid19",
+    "support_score": 0.007831,
+    "confidence_score": 0.931373,
+    "lift_score": 14.866
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emotionalintelligence",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.019866,
+    "confidence_score": 0.930502,
+    "lift_score": 11.356
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "em",
+    "consequent_hashtag": "emergingmarkets",
+    "support_score": 0.004369,
+    "confidence_score": 0.929825,
+    "lift_score": 158.869
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keynote",
+    "consequent_hashtag": "future",
+    "support_score": 0.009727,
+    "confidence_score": 0.929134,
+    "lift_score": 10.564
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keynote",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.009727,
+    "confidence_score": 0.929134,
+    "lift_score": 8.312
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bestadvice",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.01286,
+    "confidence_score": 0.928571,
+    "lift_score": 11.332
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "book",
+    "consequent_hashtag": "future",
+    "support_score": 0.013849,
+    "confidence_score": 0.928177,
+    "lift_score": 10.553
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "assetallocation",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.005276,
+    "confidence_score": 0.927536,
+    "lift_score": 21.806
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "safetyandsecurity",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.003132,
+    "confidence_score": 0.926829,
+    "lift_score": 101.292
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ebook",
+    "consequent_hashtag": "future",
+    "support_score": 0.010387,
+    "confidence_score": 0.926471,
+    "lift_score": 10.533
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reading",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.013189,
+    "confidence_score": 0.924855,
+    "lift_score": 8.48
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accelerator",
+    "consequent_hashtag": "investor",
+    "support_score": 0.008078,
+    "confidence_score": 0.924528,
+    "lift_score": 68.806
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "book",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.013766,
+    "confidence_score": 0.922652,
+    "lift_score": 8.46
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "chess",
+    "consequent_hashtag": "artificialintelligence",
+    "support_score": 0.004864,
+    "confidence_score": 0.921875,
+    "lift_score": 42.522
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "chess",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.004864,
+    "confidence_score": 0.921875,
+    "lift_score": 11.04
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "chess",
+    "consequent_hashtag": "future",
+    "support_score": 0.004864,
+    "confidence_score": 0.921875,
+    "lift_score": 10.481
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "chess",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.004864,
+    "confidence_score": 0.921875,
+    "lift_score": 8.453
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "chess",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.004864,
+    "confidence_score": 0.921875,
+    "lift_score": 8.247
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speaker",
+    "consequent_hashtag": "keynote",
+    "support_score": 0.009562,
+    "confidence_score": 0.920635,
+    "lift_score": 87.939
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivejustice",
+    "consequent_hashtag": "reproductivehealth",
+    "support_score": 0.004781,
+    "confidence_score": 0.920635,
+    "lift_score": 132.955
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reading",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.013107,
+    "confidence_score": 0.919075,
+    "lift_score": 12.132
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountants",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.010139,
+    "confidence_score": 0.91791,
+    "lift_score": 17.131
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "book",
+    "consequent_hashtag": "reading",
+    "support_score": 0.013684,
+    "confidence_score": 0.917127,
+    "lift_score": 64.31
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "book",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.013684,
+    "confidence_score": 0.917127,
+    "lift_score": 8.205
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "book",
+    "consequent_hashtag": "technology",
+    "support_score": 0.013684,
+    "confidence_score": 0.917127,
+    "lift_score": 7.584
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "centralbanks",
+    "consequent_hashtag": "markets",
+    "support_score": 0.020856,
+    "confidence_score": 0.916667,
+    "lift_score": 10.591
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "indianbanking",
+    "consequent_hashtag": "financialstability",
+    "support_score": 0.005441,
+    "confidence_score": 0.916667,
+    "lift_score": 161.161
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stockmarket",
+    "consequent_hashtag": "markets",
+    "support_score": 0.011623,
+    "confidence_score": 0.915584,
+    "lift_score": 10.578
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "future",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.080455,
+    "confidence_score": 0.914714,
+    "lift_score": 8.387
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bots",
+    "consequent_hashtag": "ai",
+    "support_score": 0.005276,
+    "confidence_score": 0.914286,
+    "lift_score": 22.361
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keynote",
+    "consequent_hashtag": "speaker",
+    "support_score": 0.009562,
+    "confidence_score": 0.913386,
+    "lift_score": 87.939
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "assetallocation",
+    "consequent_hashtag": "investmentmanagement",
+    "support_score": 0.005193,
+    "confidence_score": 0.913043,
+    "lift_score": 68.796
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitymanagement",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.005111,
+    "confidence_score": 0.911765,
+    "lift_score": 99.645
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrolsystems",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.004204,
+    "confidence_score": 0.910714,
+    "lift_score": 99.53
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fixedincome",
+    "consequent_hashtag": "investing",
+    "support_score": 0.004946,
+    "confidence_score": 0.909091,
+    "lift_score": 19.942
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ecb",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004122,
+    "confidence_score": 0.909091,
+    "lift_score": 10.503
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "management",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.02135,
+    "confidence_score": 0.908772,
+    "lift_score": 11.091
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpas",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.00981,
+    "confidence_score": 0.908397,
+    "lift_score": 16.953
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitysolutions",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.005605,
+    "confidence_score": 0.906667,
+    "lift_score": 99.088
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keynote",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.00948,
+    "confidence_score": 0.905512,
+    "lift_score": 8.303
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stockmarket",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.011458,
+    "confidence_score": 0.902597,
+    "lift_score": 21.22
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "safetyandsecurity",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.00305,
+    "confidence_score": 0.902439,
+    "lift_score": 125.833
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "federalreserve",
+    "consequent_hashtag": "markets",
+    "support_score": 0.016569,
+    "confidence_score": 0.901345,
+    "lift_score": 10.414
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "medicine",
+    "consequent_hashtag": "future",
+    "support_score": 0.075262,
+    "confidence_score": 0.901283,
+    "lift_score": 10.247
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "monetarypolicy",
+    "consequent_hashtag": "centralbanks",
+    "support_score": 0.007501,
+    "confidence_score": 0.90099,
+    "lift_score": 39.601
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "medicine",
+    "consequent_hashtag": "technology",
+    "support_score": 0.075097,
+    "confidence_score": 0.899309,
+    "lift_score": 7.437
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "future",
+    "consequent_hashtag": "technology",
+    "support_score": 0.079054,
+    "confidence_score": 0.898782,
+    "lift_score": 7.432
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fed",
+    "consequent_hashtag": "markets",
+    "support_score": 0.018795,
+    "confidence_score": 0.897638,
+    "lift_score": 10.371
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "employment",
+    "consequent_hashtag": "economy",
+    "support_score": 0.010799,
+    "confidence_score": 0.89726,
+    "lift_score": 9.01
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ebook",
+    "consequent_hashtag": "technology",
+    "support_score": 0.010057,
+    "confidence_score": 0.897059,
+    "lift_score": 7.418
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "speaker",
+    "consequent_hashtag": "technology",
+    "support_score": 0.009315,
+    "confidence_score": 0.896825,
+    "lift_score": 7.416
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investmentmanagement",
+    "consequent_hashtag": "investing",
+    "support_score": 0.01187,
+    "confidence_score": 0.89441,
+    "lift_score": 19.62
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fixedincome",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.004864,
+    "confidence_score": 0.893939,
+    "lift_score": 21.016
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financeandeconomy",
+    "consequent_hashtag": "economy",
+    "support_score": 0.004864,
+    "confidence_score": 0.893939,
+    "lift_score": 8.977
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "futureready",
+    "consequent_hashtag": "radicalcpa",
+    "support_score": 0.003462,
+    "confidence_score": 0.893617,
+    "lift_score": 16.678
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthforall",
+    "consequent_hashtag": "globalhealth",
+    "support_score": 0.009645,
+    "confidence_score": 0.89313,
+    "lift_score": 42.824
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ebook",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.009974,
+    "confidence_score": 0.889706,
+    "lift_score": 10.655
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "machinelearning",
+    "consequent_hashtag": "ai",
+    "support_score": 0.011953,
+    "confidence_score": 0.889571,
+    "lift_score": 21.757
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keymanagement",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.003297,
+    "confidence_score": 0.888889,
+    "lift_score": 158.575
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "federalreserve",
+    "consequent_hashtag": "economy",
+    "support_score": 0.016322,
+    "confidence_score": 0.887892,
+    "lift_score": 8.916
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "oil",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005853,
+    "confidence_score": 0.8875,
+    "lift_score": 10.254
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bestadvice",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.012283,
+    "confidence_score": 0.886905,
+    "lift_score": 41.541
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bestadvice",
+    "consequent_hashtag": "management",
+    "support_score": 0.012283,
+    "confidence_score": 0.886905,
+    "lift_score": 37.751
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "yields",
+    "consequent_hashtag": "equities",
+    "support_score": 0.005028,
+    "confidence_score": 0.884058,
+    "lift_score": 38.166
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "selloff",
+    "consequent_hashtag": "investmentmanagement",
+    "support_score": 0.004369,
+    "confidence_score": 0.883333,
+    "lift_score": 66.557
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "selloff",
+    "consequent_hashtag": "equities",
+    "support_score": 0.004369,
+    "confidence_score": 0.883333,
+    "lift_score": 38.134
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stockmarket",
+    "consequent_hashtag": "equities",
+    "support_score": 0.011211,
+    "confidence_score": 0.883117,
+    "lift_score": 38.125
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cnbc",
+    "consequent_hashtag": "markets",
+    "support_score": 0.00371,
+    "confidence_score": 0.882353,
+    "lift_score": 10.194
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bestadvice",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.0122,
+    "confidence_score": 0.880952,
+    "lift_score": 45.283
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpalove",
+    "consequent_hashtag": "accountantlove",
+    "support_score": 0.010964,
+    "confidence_score": 0.880795,
+    "lift_score": 80.338
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "estatemanagement",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.004204,
+    "confidence_score": 0.87931,
+    "lift_score": 142.226
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fixedincome",
+    "consequent_hashtag": "equities",
+    "support_score": 0.004781,
+    "confidence_score": 0.878788,
+    "lift_score": 37.938
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financeandeconomy",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004781,
+    "confidence_score": 0.878788,
+    "lift_score": 10.153
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrolsystems",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.004039,
+    "confidence_score": 0.875,
+    "lift_score": 122.007
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keynote",
+    "consequent_hashtag": "technology",
+    "support_score": 0.00915,
+    "confidence_score": 0.874016,
+    "lift_score": 7.227
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "centralbanks",
+    "consequent_hashtag": "economy",
+    "support_score": 0.019866,
+    "confidence_score": 0.873188,
+    "lift_score": 8.769
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ecb",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003957,
+    "confidence_score": 0.872727,
+    "lift_score": 8.764
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emotionalintelligence",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.01863,
+    "confidence_score": 0.872587,
+    "lift_score": 44.853
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "unemployment",
+    "consequent_hashtag": "economy",
+    "support_score": 0.010634,
+    "confidence_score": 0.871622,
+    "lift_score": 8.753
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "monetarypolicy",
+    "consequent_hashtag": "economy",
+    "support_score": 0.007254,
+    "confidence_score": 0.871287,
+    "lift_score": 8.75
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investmentmanagement",
+    "consequent_hashtag": "equities",
+    "support_score": 0.011541,
+    "confidence_score": 0.869565,
+    "lift_score": 37.54
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.016899,
+    "confidence_score": 0.868644,
+    "lift_score": 51.403
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accessmanagement",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.005441,
+    "confidence_score": 0.868421,
+    "lift_score": 121.09
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investing",
+    "consequent_hashtag": "markets",
+    "support_score": 0.039568,
+    "confidence_score": 0.867993,
+    "lift_score": 10.028
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fx",
+    "consequent_hashtag": "markets",
+    "support_score": 0.003792,
+    "confidence_score": 0.867925,
+    "lift_score": 10.027
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitysolutions",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.005358,
+    "confidence_score": 0.866667,
+    "lift_score": 154.611
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitysolutions",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.005358,
+    "confidence_score": 0.866667,
+    "lift_score": 120.845
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "selloff",
+    "consequent_hashtag": "investing",
+    "support_score": 0.004287,
+    "confidence_score": 0.866667,
+    "lift_score": 19.012
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keymanagement",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.003215,
+    "confidence_score": 0.866667,
+    "lift_score": 140.18
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keymanagement",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.003215,
+    "confidence_score": 0.866667,
+    "lift_score": 94.717
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "locks",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.003215,
+    "confidence_score": 0.866667,
+    "lift_score": 94.717
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "unemployment",
+    "consequent_hashtag": "jobs",
+    "support_score": 0.010551,
+    "confidence_score": 0.864865,
+    "lift_score": 49.027
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "liquidity",
+    "consequent_hashtag": "investing",
+    "support_score": 0.003132,
+    "confidence_score": 0.863636,
+    "lift_score": 18.945
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bestadvice",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.011953,
+    "confidence_score": 0.863095,
+    "lift_score": 51.074
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "trading",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004616,
+    "confidence_score": 0.861538,
+    "lift_score": 9.954
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "youtube",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.005028,
+    "confidence_score": 0.859155,
+    "lift_score": 11.341
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "youtube",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.005028,
+    "confidence_score": 0.859155,
+    "lift_score": 10.289
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "youtube",
+    "consequent_hashtag": "future",
+    "support_score": 0.005028,
+    "confidence_score": 0.859155,
+    "lift_score": 9.768
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "youtube",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.005028,
+    "confidence_score": 0.859155,
+    "lift_score": 7.878
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "youtube",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.005028,
+    "confidence_score": 0.859155,
+    "lift_score": 7.686
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "empathy",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.005935,
+    "confidence_score": 0.857143,
+    "lift_score": 10.461
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bopinion",
+    "consequent_hashtag": "economy",
+    "support_score": 0.004451,
+    "confidence_score": 0.857143,
+    "lift_score": 8.608
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrolsystems",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.003957,
+    "confidence_score": 0.857143,
+    "lift_score": 138.64
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "medicine",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.07147,
+    "confidence_score": 0.855874,
+    "lift_score": 11.298
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "future",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.075262,
+    "confidence_score": 0.85567,
+    "lift_score": 10.247
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ft",
+    "consequent_hashtag": "economy",
+    "support_score": 0.00676,
+    "confidence_score": 0.854167,
+    "lift_score": 8.578
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "progress",
+    "consequent_hashtag": "career",
+    "support_score": 0.00338,
+    "confidence_score": 0.854167,
+    "lift_score": 24.042
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthy",
+    "consequent_hashtag": "technology",
+    "support_score": 0.014756,
+    "confidence_score": 0.852381,
+    "lift_score": 7.049
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "volatility",
+    "consequent_hashtag": "economy",
+    "support_score": 0.010799,
+    "confidence_score": 0.850649,
+    "lift_score": 8.542
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "equities",
+    "consequent_hashtag": "investing",
+    "support_score": 0.019702,
+    "confidence_score": 0.850534,
+    "lift_score": 18.658
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fed",
+    "consequent_hashtag": "economy",
+    "support_score": 0.017806,
+    "confidence_score": 0.850394,
+    "lift_score": 8.54
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "indianbanking",
+    "consequent_hashtag": "economy",
+    "support_score": 0.005028,
+    "confidence_score": 0.847222,
+    "lift_score": 8.508
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "economics",
+    "consequent_hashtag": "economy",
+    "support_score": 0.009892,
+    "confidence_score": 0.84507,
+    "lift_score": 8.486
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "estatemanagement",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.004039,
+    "confidence_score": 0.844828,
+    "lift_score": 150.715
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthcare",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.091996,
+    "confidence_score": 0.843537,
+    "lift_score": 7.546
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "em",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003957,
+    "confidence_score": 0.842105,
+    "lift_score": 8.457
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emotionalintelligence",
+    "consequent_hashtag": "management",
+    "support_score": 0.01797,
+    "confidence_score": 0.841699,
+    "lift_score": 35.827
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "liquidity",
+    "consequent_hashtag": "equities",
+    "support_score": 0.00305,
+    "confidence_score": 0.840909,
+    "lift_score": 36.303
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "liquidity",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.00305,
+    "confidence_score": 0.840909,
+    "lift_score": 31.582
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialstability",
+    "consequent_hashtag": "economy",
+    "support_score": 0.004781,
+    "confidence_score": 0.84058,
+    "lift_score": 8.441
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "federalreserve",
+    "consequent_hashtag": "fed",
+    "support_score": 0.015333,
+    "confidence_score": 0.834081,
+    "lift_score": 39.836
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "equities",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.019289,
+    "confidence_score": 0.83274,
+    "lift_score": 19.577
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stockmarket",
+    "consequent_hashtag": "investing",
+    "support_score": 0.010551,
+    "confidence_score": 0.831169,
+    "lift_score": 18.233
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wsj",
+    "consequent_hashtag": "economy",
+    "support_score": 0.004864,
+    "confidence_score": 0.830986,
+    "lift_score": 8.345
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "angels",
+    "consequent_hashtag": "vcs",
+    "support_score": 0.004451,
+    "confidence_score": 0.830769,
+    "lift_score": 86.88
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "future",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.073036,
+    "confidence_score": 0.830366,
+    "lift_score": 10.961
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "careers",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.011211,
+    "confidence_score": 0.829268,
+    "lift_score": 10.121
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "interestrates",
+    "consequent_hashtag": "economy",
+    "support_score": 0.010799,
+    "confidence_score": 0.829114,
+    "lift_score": 8.326
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bloomberg",
+    "consequent_hashtag": "markets",
+    "support_score": 0.012283,
+    "confidence_score": 0.827778,
+    "lift_score": 9.564
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "facilitiesmanagement",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.005935,
+    "confidence_score": 0.827586,
+    "lift_score": 90.445
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "softskills",
+    "consequent_hashtag": "career",
+    "support_score": 0.004699,
+    "confidence_score": 0.826087,
+    "lift_score": 23.251
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpas",
+    "consequent_hashtag": "accountants",
+    "support_score": 0.008903,
+    "confidence_score": 0.824427,
+    "lift_score": 74.635
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitymanagement",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.004616,
+    "confidence_score": 0.823529,
+    "lift_score": 114.83
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "currency",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004616,
+    "confidence_score": 0.823529,
+    "lift_score": 9.515
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "digitalhealth",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.091996,
+    "confidence_score": 0.823009,
+    "lift_score": 7.546
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "keymanagement",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.00305,
+    "confidence_score": 0.822222,
+    "lift_score": 114.648
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloud",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.007501,
+    "confidence_score": 0.81982,
+    "lift_score": 19.274
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accessmanagement",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.005111,
+    "confidence_score": 0.815789,
+    "lift_score": 89.156
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bopinion",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004204,
+    "confidence_score": 0.809524,
+    "lift_score": 9.353
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "employment",
+    "consequent_hashtag": "unemployment",
+    "support_score": 0.009727,
+    "confidence_score": 0.808219,
+    "lift_score": 66.247
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountants",
+    "consequent_hashtag": "cpas",
+    "support_score": 0.008903,
+    "confidence_score": 0.80597,
+    "lift_score": 74.635
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "volatility",
+    "consequent_hashtag": "investing",
+    "support_score": 0.010222,
+    "confidence_score": 0.805195,
+    "lift_score": 17.663
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthcare",
+    "consequent_hashtag": "technology",
+    "support_score": 0.087792,
+    "confidence_score": 0.804989,
+    "lift_score": 6.657
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "careers",
+    "consequent_hashtag": "management",
+    "support_score": 0.010881,
+    "confidence_score": 0.804878,
+    "lift_score": 34.26
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "careers",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.010799,
+    "confidence_score": 0.79878,
+    "lift_score": 57.679
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "unemployment",
+    "consequent_hashtag": "employment",
+    "support_score": 0.009727,
+    "confidence_score": 0.797297,
+    "lift_score": 66.247
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "yields",
+    "consequent_hashtag": "investmentmanagement",
+    "support_score": 0.004534,
+    "confidence_score": 0.797101,
+    "lift_score": 60.06
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "humanbehavior",
+    "consequent_hashtag": "indistractable",
+    "support_score": 0.004534,
+    "confidence_score": 0.797101,
+    "lift_score": 34.783
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "yields",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.004534,
+    "confidence_score": 0.797101,
+    "lift_score": 29.937
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid_19",
+    "consequent_hashtag": "coronavirus",
+    "support_score": 0.006677,
+    "confidence_score": 0.794118,
+    "lift_score": 21.034
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "advertising",
+    "consequent_hashtag": "marketing",
+    "support_score": 0.004122,
+    "confidence_score": 0.793651,
+    "lift_score": 26.596
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "equities",
+    "consequent_hashtag": "economy",
+    "support_score": 0.018383,
+    "confidence_score": 0.793594,
+    "lift_score": 7.969
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "estatemanagement",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.003792,
+    "confidence_score": 0.793103,
+    "lift_score": 126.594
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "careers",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.010716,
+    "confidence_score": 0.792683,
+    "lift_score": 40.746
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personaldevelopment",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.008656,
+    "confidence_score": 0.789474,
+    "lift_score": 9.635
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emergingmarkets",
+    "consequent_hashtag": "economy",
+    "support_score": 0.004616,
+    "confidence_score": 0.788732,
+    "lift_score": 7.921
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "artificialintelligence",
+    "consequent_hashtag": "ai",
+    "support_score": 0.017064,
+    "confidence_score": 0.787072,
+    "lift_score": 19.25
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "careers",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.010634,
+    "confidence_score": 0.786585,
+    "lift_score": 36.842
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrolsystems",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.003627,
+    "confidence_score": 0.785714,
+    "lift_score": 140.169
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrolsystems",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.003627,
+    "confidence_score": 0.785714,
+    "lift_score": 83.61
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "markets",
+    "consequent_hashtag": "economy",
+    "support_score": 0.067925,
+    "confidence_score": 0.784762,
+    "lift_score": 7.881
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cnbc",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003297,
+    "confidence_score": 0.784314,
+    "lift_score": 7.876
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bloomberg",
+    "consequent_hashtag": "economy",
+    "support_score": 0.011623,
+    "confidence_score": 0.783333,
+    "lift_score": 7.866
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investmentmanagement",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.010387,
+    "confidence_score": 0.782609,
+    "lift_score": 18.399
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "management",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.018383,
+    "confidence_score": 0.782456,
+    "lift_score": 40.22
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ecb",
+    "consequent_hashtag": "centralbanks",
+    "support_score": 0.003545,
+    "confidence_score": 0.781818,
+    "lift_score": 34.363
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "machinelearning",
+    "consequent_hashtag": "technology",
+    "support_score": 0.010469,
+    "confidence_score": 0.779141,
+    "lift_score": 6.443
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "gold",
+    "consequent_hashtag": "markets",
+    "support_score": 0.003462,
+    "confidence_score": 0.777778,
+    "lift_score": 8.986
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bonds",
+    "consequent_hashtag": "economy",
+    "support_score": 0.020691,
+    "confidence_score": 0.77709,
+    "lift_score": 7.804
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid_19",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.006512,
+    "confidence_score": 0.77451,
+    "lift_score": 6.929
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personaldevelopment",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.008491,
+    "confidence_score": 0.774436,
+    "lift_score": 39.808
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "womensleadership",
+    "consequent_hashtag": "womenleaders",
+    "support_score": 0.00338,
+    "confidence_score": 0.773585,
+    "lift_score": 87.704
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitysolutions",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.004781,
+    "confidence_score": 0.773333,
+    "lift_score": 123.438
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "volatility",
+    "consequent_hashtag": "equities",
+    "support_score": 0.00981,
+    "confidence_score": 0.772727,
+    "lift_score": 33.359
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "yields",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.004369,
+    "confidence_score": 0.768116,
+    "lift_score": 18.058
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personaldevelopment",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.008408,
+    "confidence_score": 0.766917,
+    "lift_score": 35.921
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "selloff",
+    "consequent_hashtag": "volatility",
+    "support_score": 0.003792,
+    "confidence_score": 0.766667,
+    "lift_score": 60.392
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "management",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.01797,
+    "confidence_score": 0.764912,
+    "lift_score": 35.827
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investmentmanagement",
+    "consequent_hashtag": "economy",
+    "support_score": 0.010139,
+    "confidence_score": 0.763975,
+    "lift_score": 7.672
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accessmanagement",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.004781,
+    "confidence_score": 0.763158,
+    "lift_score": 123.438
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bonds",
+    "consequent_hashtag": "investing",
+    "support_score": 0.020279,
+    "confidence_score": 0.76161,
+    "lift_score": 16.707
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personaldevelopment",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.008326,
+    "confidence_score": 0.759398,
+    "lift_score": 44.938
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "facilitiesmanagement",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.005441,
+    "confidence_score": 0.758621,
+    "lift_score": 121.09
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "recession",
+    "consequent_hashtag": "economy",
+    "support_score": 0.005688,
+    "confidence_score": 0.758242,
+    "lift_score": 7.614
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "digitalhealth",
+    "consequent_hashtag": "technology",
+    "support_score": 0.084577,
+    "confidence_score": 0.756637,
+    "lift_score": 6.257
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "gdp",
+    "consequent_hashtag": "economy",
+    "support_score": 0.00305,
+    "confidence_score": 0.755102,
+    "lift_score": 7.583
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid_19",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.006347,
+    "confidence_score": 0.754902,
+    "lift_score": 9.965
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid_19",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.006347,
+    "confidence_score": 0.754902,
+    "lift_score": 6.922
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stocks",
+    "consequent_hashtag": "markets",
+    "support_score": 0.032067,
+    "confidence_score": 0.753876,
+    "lift_score": 8.71
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emotionalintelligence",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.016075,
+    "confidence_score": 0.752896,
+    "lift_score": 44.553
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personaldevelopment",
+    "consequent_hashtag": "management",
+    "support_score": 0.008243,
+    "confidence_score": 0.75188,
+    "lift_score": 32.004
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ft",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005935,
+    "confidence_score": 0.75,
+    "lift_score": 8.665
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid__19",
+    "consequent_hashtag": "covid19economy",
+    "support_score": 0.003215,
+    "confidence_score": 0.75,
+    "lift_score": 159.618
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "facilitiesmanagement",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.005358,
+    "confidence_score": 0.747126,
+    "lift_score": 120.845
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emergingmarkets",
+    "consequent_hashtag": "em",
+    "support_score": 0.004369,
+    "confidence_score": 0.746479,
+    "lift_score": 158.869
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eq",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.004122,
+    "confidence_score": 0.746269,
+    "lift_score": 34.954
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bopinion",
+    "consequent_hashtag": "bloomberg",
+    "support_score": 0.003874,
+    "confidence_score": 0.746032,
+    "lift_score": 50.278
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "taxseason",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.00338,
+    "confidence_score": 0.745455,
+    "lift_score": 26.994
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "monetarypolicy",
+    "consequent_hashtag": "federalreserve",
+    "support_score": 0.006183,
+    "confidence_score": 0.742574,
+    "lift_score": 40.395
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "economics",
+    "consequent_hashtag": "markets",
+    "support_score": 0.008656,
+    "confidence_score": 0.739437,
+    "lift_score": 8.543
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthcare",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.08062,
+    "confidence_score": 0.739229,
+    "lift_score": 8.853
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthcare",
+    "consequent_hashtag": "future",
+    "support_score": 0.080455,
+    "confidence_score": 0.737717,
+    "lift_score": 8.387
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accessmanagement",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.004616,
+    "confidence_score": 0.736842,
+    "lift_score": 78.409
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "em",
+    "consequent_hashtag": "markets",
+    "support_score": 0.003462,
+    "confidence_score": 0.736842,
+    "lift_score": 8.513
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "relationships",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.005523,
+    "confidence_score": 0.736264,
+    "lift_score": 8.986
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "machinelearning",
+    "consequent_hashtag": "artificialintelligence",
+    "support_score": 0.009892,
+    "confidence_score": 0.736196,
+    "lift_score": 33.957
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stringtheory",
+    "consequent_hashtag": "personalbranding",
+    "support_score": 0.014014,
+    "confidence_score": 0.735931,
+    "lift_score": 31.998
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitymanagement",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.004122,
+    "confidence_score": 0.735294,
+    "lift_score": 117.366
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "digitalhealth",
+    "consequent_hashtag": "future",
+    "support_score": 0.082104,
+    "confidence_score": 0.734513,
+    "lift_score": 8.351
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "jobs",
+    "consequent_hashtag": "economy",
+    "support_score": 0.012942,
+    "confidence_score": 0.733645,
+    "lift_score": 7.367
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "monetarypolicy",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.0061,
+    "confidence_score": 0.732673,
+    "lift_score": 27.517
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emergingmarkets",
+    "consequent_hashtag": "markets",
+    "support_score": 0.004287,
+    "confidence_score": 0.732394,
+    "lift_score": 8.462
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fed",
+    "consequent_hashtag": "federalreserve",
+    "support_score": 0.015333,
+    "confidence_score": 0.732283,
+    "lift_score": 39.836
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "technology",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.087792,
+    "confidence_score": 0.725971,
+    "lift_score": 6.657
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "digitalhealth",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.081032,
+    "confidence_score": 0.724926,
+    "lift_score": 8.681
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "coronavirus",
+    "consequent_hashtag": "covid19",
+    "support_score": 0.027368,
+    "confidence_score": 0.724891,
+    "lift_score": 11.571
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialservices",
+    "consequent_hashtag": "banking",
+    "support_score": 0.006677,
+    "confidence_score": 0.723214,
+    "lift_score": 51.913
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitymanagement",
+    "consequent_hashtag": "estatemanagement",
+    "support_score": 0.004039,
+    "confidence_score": 0.720588,
+    "lift_score": 150.715
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "thoughtleadership",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.003132,
+    "confidence_score": 0.716981,
+    "lift_score": 8.75
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bonds",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.01896,
+    "confidence_score": 0.712074,
+    "lift_score": 16.741
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investors",
+    "consequent_hashtag": "investing",
+    "support_score": 0.023823,
+    "confidence_score": 0.711823,
+    "lift_score": 15.615
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "machinelearning",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.009562,
+    "confidence_score": 0.711656,
+    "lift_score": 6.525
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid__19",
+    "consequent_hashtag": "covid19",
+    "support_score": 0.00305,
+    "confidence_score": 0.711538,
+    "lift_score": 11.357
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "health",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.029346,
+    "confidence_score": 0.707753,
+    "lift_score": 6.49
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "tax",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.006183,
+    "confidence_score": 0.707547,
+    "lift_score": 25.622
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eqapplied",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.011953,
+    "confidence_score": 0.707317,
+    "lift_score": 51.074
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "securitysolutions",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.004369,
+    "confidence_score": 0.706667,
+    "lift_score": 75.198
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "debt",
+    "consequent_hashtag": "economy",
+    "support_score": 0.005358,
+    "confidence_score": 0.706522,
+    "lift_score": 7.095
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "interestrates",
+    "consequent_hashtag": "markets",
+    "support_score": 0.00915,
+    "confidence_score": 0.702532,
+    "lift_score": 8.117
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid19economy",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003297,
+    "confidence_score": 0.701754,
+    "lift_score": 7.047
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "volatility",
+    "consequent_hashtag": "centralbanks",
+    "support_score": 0.008903,
+    "confidence_score": 0.701299,
+    "lift_score": 30.824
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "facilitiesmanagement",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.005028,
+    "confidence_score": 0.701149,
+    "lift_score": 74.611
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "roundtable",
+    "consequent_hashtag": "startups",
+    "support_score": 0.004039,
+    "confidence_score": 0.7,
+    "lift_score": 20.17
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "technology",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.084577,
+    "confidence_score": 0.699387,
+    "lift_score": 6.257
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investors",
+    "consequent_hashtag": "markets",
+    "support_score": 0.023329,
+    "confidence_score": 0.697044,
+    "lift_score": 8.053
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialstability",
+    "consequent_hashtag": "banks",
+    "support_score": 0.003957,
+    "confidence_score": 0.695652,
+    "lift_score": 62.977
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountingfirm",
+    "consequent_hashtag": "cpafirm",
+    "support_score": 0.00676,
+    "confidence_score": 0.694915,
+    "lift_score": 54.039
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrol",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.006347,
+    "confidence_score": 0.693694,
+    "lift_score": 73.818
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "maternalhealth",
+    "consequent_hashtag": "reproductivehealth",
+    "support_score": 0.003545,
+    "confidence_score": 0.693548,
+    "lift_score": 100.16
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "trading",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.00371,
+    "confidence_score": 0.692308,
+    "lift_score": 16.276
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "trading",
+    "consequent_hashtag": "investing",
+    "support_score": 0.00371,
+    "confidence_score": 0.692308,
+    "lift_score": 15.187
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "artificialintelligence",
+    "consequent_hashtag": "technology",
+    "support_score": 0.015003,
+    "confidence_score": 0.692015,
+    "lift_score": 5.722
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivehealth",
+    "consequent_hashtag": "reproductivejustice",
+    "support_score": 0.004781,
+    "confidence_score": 0.690476,
+    "lift_score": 132.955
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "connection",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.003462,
+    "confidence_score": 0.688525,
+    "lift_score": 8.403
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stockmarket",
+    "consequent_hashtag": "investmentmanagement",
+    "support_score": 0.008738,
+    "confidence_score": 0.688312,
+    "lift_score": 51.863
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "management",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.016075,
+    "confidence_score": 0.684211,
+    "lift_score": 40.489
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid19economy",
+    "consequent_hashtag": "covid__19",
+    "support_score": 0.003215,
+    "confidence_score": 0.684211,
+    "lift_score": 159.618
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "economy",
+    "consequent_hashtag": "markets",
+    "support_score": 0.067925,
+    "confidence_score": 0.682119,
+    "lift_score": 7.881
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "indianbanking",
+    "consequent_hashtag": "banks",
+    "support_score": 0.004039,
+    "confidence_score": 0.680556,
+    "lift_score": 61.611
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "abloy",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.006347,
+    "confidence_score": 0.675439,
+    "lift_score": 73.818
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "healthcare",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.073448,
+    "confidence_score": 0.673469,
+    "lift_score": 8.89
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "digitalhealth",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.075262,
+    "confidence_score": 0.673304,
+    "lift_score": 8.888
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "artificialintelligence",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.014591,
+    "confidence_score": 0.673004,
+    "lift_score": 6.171
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eq",
+    "consequent_hashtag": "management",
+    "support_score": 0.00371,
+    "confidence_score": 0.671642,
+    "lift_score": 28.588
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "machinelearning",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.008985,
+    "confidence_score": 0.668712,
+    "lift_score": 5.982
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "empathy",
+    "consequent_hashtag": "emotionalintelligence",
+    "support_score": 0.004616,
+    "confidence_score": 0.666667,
+    "lift_score": 31.225
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financeandeconomy",
+    "consequent_hashtag": "investing",
+    "support_score": 0.003627,
+    "confidence_score": 0.666667,
+    "lift_score": 14.624
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fed",
+    "consequent_hashtag": "centralbanks",
+    "support_score": 0.013931,
+    "confidence_score": 0.665354,
+    "lift_score": 29.244
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpas",
+    "consequent_hashtag": "cpalove",
+    "support_score": 0.007172,
+    "confidence_score": 0.664122,
+    "lift_score": 53.354
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "federalreserve",
+    "consequent_hashtag": "centralbanks",
+    "support_score": 0.0122,
+    "confidence_score": 0.663677,
+    "lift_score": 29.171
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "artificialintelligence",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.014343,
+    "confidence_score": 0.661597,
+    "lift_score": 5.919
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accessmanagement",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.004122,
+    "confidence_score": 0.657895,
+    "lift_score": 117.366
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountants",
+    "consequent_hashtag": "cpalove",
+    "support_score": 0.007254,
+    "confidence_score": 0.656716,
+    "lift_score": 52.759
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eq",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.003627,
+    "confidence_score": 0.656716,
+    "lift_score": 33.757
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "communication",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.010222,
+    "confidence_score": 0.656085,
+    "lift_score": 8.007
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "health",
+    "consequent_hashtag": "technology",
+    "support_score": 0.027121,
+    "confidence_score": 0.654076,
+    "lift_score": 5.409
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "technology",
+    "consequent_hashtag": "future",
+    "support_score": 0.079054,
+    "confidence_score": 0.653715,
+    "lift_score": 7.432
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialstability",
+    "consequent_hashtag": "finance",
+    "support_score": 0.00371,
+    "confidence_score": 0.652174,
+    "lift_score": 81.562
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "career",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.023164,
+    "confidence_score": 0.651972,
+    "lift_score": 7.957
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "interestrates",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.008491,
+    "confidence_score": 0.651899,
+    "lift_score": 24.484
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "equities",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.015085,
+    "confidence_score": 0.651246,
+    "lift_score": 24.459
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "work",
+    "consequent_hashtag": "kellyemedia",
+    "support_score": 0.005358,
+    "confidence_score": 0.65,
+    "lift_score": 47.216
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "finance",
+    "consequent_hashtag": "economy",
+    "support_score": 0.005193,
+    "confidence_score": 0.649485,
+    "lift_score": 6.522
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrol",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.005935,
+    "confidence_score": 0.648649,
+    "lift_score": 90.445
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "trading",
+    "consequent_hashtag": "equities",
+    "support_score": 0.003462,
+    "confidence_score": 0.646154,
+    "lift_score": 27.895
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "jobs",
+    "consequent_hashtag": "employment",
+    "support_score": 0.011376,
+    "confidence_score": 0.64486,
+    "lift_score": 53.581
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "mindset",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.003874,
+    "confidence_score": 0.643836,
+    "lift_score": 7.858
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "facilitiesmanagement",
+    "consequent_hashtag": "estatemanagement",
+    "support_score": 0.004616,
+    "confidence_score": 0.643678,
+    "lift_score": 134.629
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investing",
+    "consequent_hashtag": "economy",
+    "support_score": 0.029264,
+    "confidence_score": 0.641953,
+    "lift_score": 6.447
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "eq",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.003545,
+    "confidence_score": 0.641791,
+    "lift_score": 37.978
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "indianbanking",
+    "consequent_hashtag": "finance",
+    "support_score": 0.003792,
+    "confidence_score": 0.638889,
+    "lift_score": 79.901
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "health",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.026461,
+    "confidence_score": 0.638171,
+    "lift_score": 5.709
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivejustice",
+    "consequent_hashtag": "globalhealth",
+    "support_score": 0.003297,
+    "confidence_score": 0.634921,
+    "lift_score": 30.444
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "currency",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003545,
+    "confidence_score": 0.632353,
+    "lift_score": 6.35
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "research",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.003957,
+    "confidence_score": 0.631579,
+    "lift_score": 5.791
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "maternalhealth",
+    "consequent_hashtag": "reproductivejustice",
+    "support_score": 0.003215,
+    "confidence_score": 0.629032,
+    "lift_score": 121.124
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "maternalhealth",
+    "consequent_hashtag": "globalhealth",
+    "support_score": 0.003215,
+    "confidence_score": 0.629032,
+    "lift_score": 30.161
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.0122,
+    "confidence_score": 0.627119,
+    "lift_score": 45.283
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "design",
+    "consequent_hashtag": "technology",
+    "support_score": 0.008243,
+    "confidence_score": 0.625,
+    "lift_score": 5.168
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloudaccounting",
+    "consequent_hashtag": "accountingfirm",
+    "support_score": 0.004122,
+    "confidence_score": 0.625,
+    "lift_score": 64.253
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "technology",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.075097,
+    "confidence_score": 0.620995,
+    "lift_score": 7.437
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "work",
+    "consequent_hashtag": "gender",
+    "support_score": 0.005111,
+    "confidence_score": 0.62,
+    "lift_score": 53.723
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accounting",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.008326,
+    "confidence_score": 0.619632,
+    "lift_score": 22.438
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "justq",
+    "consequent_hashtag": "entrepreneurship",
+    "support_score": 0.007501,
+    "confidence_score": 0.619048,
+    "lift_score": 16.838
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "empathy",
+    "consequent_hashtag": "eqapplied",
+    "support_score": 0.004287,
+    "confidence_score": 0.619048,
+    "lift_score": 36.633
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "empathy",
+    "consequent_hashtag": "makeemotionsworkforyounotagainstyou",
+    "support_score": 0.004287,
+    "confidence_score": 0.619048,
+    "lift_score": 31.821
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivejustice",
+    "consequent_hashtag": "maternalhealth",
+    "support_score": 0.003215,
+    "confidence_score": 0.619048,
+    "lift_score": 121.124
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpas",
+    "consequent_hashtag": "accountantlove",
+    "support_score": 0.006677,
+    "confidence_score": 0.618321,
+    "lift_score": 56.397
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "interestrates",
+    "consequent_hashtag": "investing",
+    "support_score": 0.007996,
+    "confidence_score": 0.613924,
+    "lift_score": 13.467
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrol",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.005605,
+    "confidence_score": 0.612613,
+    "lift_score": 99.088
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "centralbanks",
+    "consequent_hashtag": "fed",
+    "support_score": 0.013931,
+    "confidence_score": 0.612319,
+    "lift_score": 29.244
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "banks",
+    "consequent_hashtag": "banking",
+    "support_score": 0.00676,
+    "confidence_score": 0.61194,
+    "lift_score": 43.926
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stocks",
+    "consequent_hashtag": "investing",
+    "support_score": 0.025967,
+    "confidence_score": 0.610465,
+    "lift_score": 13.392
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "personalbranding",
+    "consequent_hashtag": "stringtheory",
+    "support_score": 0.014014,
+    "confidence_score": 0.609319,
+    "lift_score": 31.998
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountantlove",
+    "consequent_hashtag": "cpas",
+    "support_score": 0.006677,
+    "confidence_score": 0.609023,
+    "lift_score": 56.397
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "artificialintelligence",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.013189,
+    "confidence_score": 0.608365,
+    "lift_score": 7.285
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivehealth",
+    "consequent_hashtag": "globalhealth",
+    "support_score": 0.004204,
+    "confidence_score": 0.607143,
+    "lift_score": 29.112
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "research",
+    "consequent_hashtag": "technology",
+    "support_score": 0.003792,
+    "confidence_score": 0.605263,
+    "lift_score": 5.005
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "technology",
+    "consequent_hashtag": "themedicalfuturist",
+    "support_score": 0.073036,
+    "confidence_score": 0.603954,
+    "lift_score": 7.972
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investor",
+    "consequent_hashtag": "accelerator",
+    "support_score": 0.008078,
+    "confidence_score": 0.601227,
+    "lift_score": 68.806
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "jobs",
+    "consequent_hashtag": "unemployment",
+    "support_score": 0.010551,
+    "confidence_score": 0.598131,
+    "lift_score": 49.027
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "empathy",
+    "consequent_hashtag": "management",
+    "support_score": 0.004122,
+    "confidence_score": 0.595238,
+    "lift_score": 25.336
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountantlove",
+    "consequent_hashtag": "accountants",
+    "support_score": 0.006512,
+    "confidence_score": 0.593985,
+    "lift_score": 53.773
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "research",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.00371,
+    "confidence_score": 0.592105,
+    "lift_score": 5.297
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "payments",
+    "consequent_hashtag": "banking",
+    "support_score": 0.004781,
+    "confidence_score": 0.591837,
+    "lift_score": 42.483
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "wsj",
+    "consequent_hashtag": "markets",
+    "support_score": 0.003462,
+    "confidence_score": 0.591549,
+    "lift_score": 6.834
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "europe",
+    "consequent_hashtag": "economy",
+    "support_score": 0.003462,
+    "confidence_score": 0.591549,
+    "lift_score": 5.94
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "funding",
+    "consequent_hashtag": "startup",
+    "support_score": 0.004039,
+    "confidence_score": 0.590361,
+    "lift_score": 14.439
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountants",
+    "consequent_hashtag": "accountantlove",
+    "support_score": 0.006512,
+    "confidence_score": 0.589552,
+    "lift_score": 53.773
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "ai",
+    "consequent_hashtag": "technology",
+    "support_score": 0.024071,
+    "confidence_score": 0.58871,
+    "lift_score": 4.868
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "security",
+    "consequent_hashtag": "accesscontrol",
+    "support_score": 0.003874,
+    "confidence_score": 0.5875,
+    "lift_score": 64.207
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "security",
+    "consequent_hashtag": "abloy",
+    "support_score": 0.003874,
+    "confidence_score": 0.5875,
+    "lift_score": 62.517
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloudaccounting",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.003874,
+    "confidence_score": 0.5875,
+    "lift_score": 21.275
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloudaccounting",
+    "consequent_hashtag": "technology",
+    "support_score": 0.003874,
+    "confidence_score": 0.5875,
+    "lift_score": 4.858
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "federalreserve",
+    "consequent_hashtag": "investing",
+    "support_score": 0.010799,
+    "confidence_score": 0.587444,
+    "lift_score": 12.887
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bots",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.00338,
+    "confidence_score": 0.585714,
+    "lift_score": 21.21
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpafirm",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.007501,
+    "confidence_score": 0.583333,
+    "lift_score": 21.124
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpalove",
+    "consequent_hashtag": "accountants",
+    "support_score": 0.007254,
+    "confidence_score": 0.582781,
+    "lift_score": 52.759
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "payments",
+    "consequent_hashtag": "fintech",
+    "support_score": 0.004699,
+    "confidence_score": 0.581633,
+    "lift_score": 28.451
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "research",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.003627,
+    "confidence_score": 0.578947,
+    "lift_score": 6.933
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "video",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.005853,
+    "confidence_score": 0.577236,
+    "lift_score": 5.293
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "video",
+    "consequent_hashtag": "digitalhealth",
+    "support_score": 0.005853,
+    "confidence_score": 0.577236,
+    "lift_score": 5.164
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpalove",
+    "consequent_hashtag": "cpas",
+    "support_score": 0.007172,
+    "confidence_score": 0.576159,
+    "lift_score": 53.354
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "emotionalintelligence",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.012283,
+    "confidence_score": 0.57529,
+    "lift_score": 41.541
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cloudaccounting",
+    "consequent_hashtag": "cpafirm",
+    "support_score": 0.003792,
+    "confidence_score": 0.575,
+    "lift_score": 44.714
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investing",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.025967,
+    "confidence_score": 0.56962,
+    "lift_score": 13.392
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "bonds",
+    "consequent_hashtag": "equities",
+    "support_score": 0.015085,
+    "confidence_score": 0.566563,
+    "lift_score": 24.459
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialstability",
+    "consequent_hashtag": "growth",
+    "support_score": 0.003215,
+    "confidence_score": 0.565217,
+    "lift_score": 24.314
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "oil",
+    "consequent_hashtag": "economy",
+    "support_score": 0.00371,
+    "confidence_score": 0.5625,
+    "lift_score": 5.649
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "centralbanks",
+    "consequent_hashtag": "investing",
+    "support_score": 0.012777,
+    "confidence_score": 0.561594,
+    "lift_score": 12.32
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "fed",
+    "consequent_hashtag": "investing",
+    "support_score": 0.011706,
+    "confidence_score": 0.559055,
+    "lift_score": 12.264
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "b2b",
+    "consequent_hashtag": "marketing",
+    "support_score": 0.004699,
+    "confidence_score": 0.558824,
+    "lift_score": 18.727
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "currency",
+    "consequent_hashtag": "investing",
+    "support_score": 0.003132,
+    "confidence_score": 0.558824,
+    "lift_score": 12.259
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrol",
+    "consequent_hashtag": "securitymanagement",
+    "support_score": 0.005111,
+    "confidence_score": 0.558559,
+    "lift_score": 99.645
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accesscontrol",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.005111,
+    "confidence_score": 0.558559,
+    "lift_score": 89.156
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialservices",
+    "consequent_hashtag": "fintech",
+    "support_score": 0.005111,
+    "confidence_score": 0.553571,
+    "lift_score": 27.078
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "video",
+    "consequent_hashtag": "future",
+    "support_score": 0.005605,
+    "confidence_score": 0.552846,
+    "lift_score": 6.285
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "justq",
+    "consequent_hashtag": "business",
+    "support_score": 0.006677,
+    "confidence_score": 0.55102,
+    "lift_score": 12.243
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "interestrates",
+    "consequent_hashtag": "equities",
+    "support_score": 0.007172,
+    "confidence_score": 0.550633,
+    "lift_score": 23.771
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "banking",
+    "consequent_hashtag": "fintech",
+    "support_score": 0.007666,
+    "confidence_score": 0.550296,
+    "lift_score": 26.918
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "video",
+    "consequent_hashtag": "technology",
+    "support_score": 0.005523,
+    "confidence_score": 0.544715,
+    "lift_score": 4.504
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "gender",
+    "consequent_hashtag": "kellyemedia",
+    "support_score": 0.006265,
+    "confidence_score": 0.542857,
+    "lift_score": 39.434
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "indianbanking",
+    "consequent_hashtag": "financialservices",
+    "support_score": 0.003215,
+    "confidence_score": 0.541667,
+    "lift_score": 58.669
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "tax",
+    "consequent_hashtag": "accounting",
+    "support_score": 0.004699,
+    "confidence_score": 0.537736,
+    "lift_score": 40.02
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "centralbanks",
+    "consequent_hashtag": "federalreserve",
+    "support_score": 0.0122,
+    "confidence_score": 0.536232,
+    "lift_score": 29.171
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "financialservices",
+    "consequent_hashtag": "banks",
+    "support_score": 0.004946,
+    "confidence_score": 0.535714,
+    "lift_score": 48.498
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "abloy",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.005028,
+    "confidence_score": 0.535088,
+    "lift_score": 74.611
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "video",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.005358,
+    "confidence_score": 0.528455,
+    "lift_score": 6.328
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "cpafirm",
+    "consequent_hashtag": "accountingfirm",
+    "support_score": 0.00676,
+    "confidence_score": 0.525641,
+    "lift_score": 54.039
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "management",
+    "consequent_hashtag": "bestadvice",
+    "support_score": 0.012283,
+    "confidence_score": 0.522807,
+    "lift_score": 37.751
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investing",
+    "consequent_hashtag": "investors",
+    "support_score": 0.023823,
+    "confidence_score": 0.522604,
+    "lift_score": 15.615
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "accountingfirm",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.005028,
+    "confidence_score": 0.516949,
+    "lift_score": 18.72
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "diversity",
+    "consequent_hashtag": "inclusion",
+    "support_score": 0.003874,
+    "confidence_score": 0.516484,
+    "lift_score": 67.371
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "entrepreneur",
+    "consequent_hashtag": "founder",
+    "support_score": 0.010551,
+    "confidence_score": 0.516129,
+    "lift_score": 24.554
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stocks",
+    "consequent_hashtag": "economy",
+    "support_score": 0.021845,
+    "confidence_score": 0.513566,
+    "lift_score": 5.157
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "security",
+    "consequent_hashtag": "facilitiesmanagement",
+    "support_score": 0.00338,
+    "confidence_score": 0.5125,
+    "lift_score": 71.461
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "oil",
+    "consequent_hashtag": "stocks",
+    "support_score": 0.00338,
+    "confidence_score": 0.5125,
+    "lift_score": 12.049
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "reproductivehealth",
+    "consequent_hashtag": "maternalhealth",
+    "support_score": 0.003545,
+    "confidence_score": 0.511905,
+    "lift_score": 100.16
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "globaldevelopment",
+    "consequent_hashtag": "globalhealth",
+    "support_score": 0.008656,
+    "confidence_score": 0.509709,
+    "lift_score": 24.44
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "data",
+    "consequent_hashtag": "technology",
+    "support_score": 0.004534,
+    "confidence_score": 0.509259,
+    "lift_score": 4.211
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "inclusion",
+    "consequent_hashtag": "diversity",
+    "support_score": 0.003874,
+    "confidence_score": 0.505376,
+    "lift_score": 67.371
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "founder",
+    "consequent_hashtag": "entrepreneur",
+    "support_score": 0.010551,
+    "confidence_score": 0.501961,
+    "lift_score": 24.554
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "brand",
+    "consequent_hashtag": "marketing",
+    "support_score": 0.003297,
+    "confidence_score": 0.5,
+    "lift_score": 16.756
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "research",
+    "consequent_hashtag": "future",
+    "support_score": 0.003132,
+    "confidence_score": 0.5,
+    "lift_score": 5.685
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "leader",
+    "consequent_hashtag": "ceo",
+    "support_score": 0.003132,
+    "confidence_score": 0.493506,
+    "lift_score": 46.052
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "abloy",
+    "consequent_hashtag": "accessmanagement",
+    "support_score": 0.004616,
+    "confidence_score": 0.491228,
+    "lift_score": 78.409
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "design",
+    "consequent_hashtag": "healthcare",
+    "support_score": 0.00643,
+    "confidence_score": 0.4875,
+    "lift_score": 4.47
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "employment",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005853,
+    "confidence_score": 0.486301,
+    "lift_score": 5.618
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "banking",
+    "consequent_hashtag": "banks",
+    "support_score": 0.00676,
+    "confidence_score": 0.485207,
+    "lift_score": 43.926
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "radicalcpa",
+    "consequent_hashtag": "cpa",
+    "support_score": 0.025967,
+    "confidence_score": 0.484615,
+    "lift_score": 17.549
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "health",
+    "consequent_hashtag": "medicine",
+    "support_score": 0.020031,
+    "confidence_score": 0.483101,
+    "lift_score": 5.785
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "culture",
+    "consequent_hashtag": "leadership",
+    "support_score": 0.003957,
+    "confidence_score": 0.48,
+    "lift_score": 5.858
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "banking",
+    "consequent_hashtag": "financialservices",
+    "support_score": 0.006677,
+    "confidence_score": 0.47929,
+    "lift_score": 51.913
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "blockchain",
+    "consequent_hashtag": "fintech",
+    "support_score": 0.00305,
+    "confidence_score": 0.474359,
+    "lift_score": 23.203
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "finance",
+    "consequent_hashtag": "indianbanking",
+    "support_score": 0.003792,
+    "confidence_score": 0.474227,
+    "lift_score": 79.901
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "relationships",
+    "consequent_hashtag": "communication",
+    "support_score": 0.003545,
+    "confidence_score": 0.472527,
+    "lift_score": 30.329
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "data",
+    "consequent_hashtag": "ai",
+    "support_score": 0.004204,
+    "confidence_score": 0.472222,
+    "lift_score": 11.549
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "unemployment",
+    "consequent_hashtag": "markets",
+    "support_score": 0.005688,
+    "confidence_score": 0.466216,
+    "lift_score": 5.386
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "vcs",
+    "consequent_hashtag": "angels",
+    "support_score": 0.004451,
+    "confidence_score": 0.465517,
+    "lift_score": 86.88
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "abloy",
+    "consequent_hashtag": "securitysolutions",
+    "support_score": 0.004369,
+    "confidence_score": 0.464912,
+    "lift_score": 75.198
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid",
+    "consequent_hashtag": "economy",
+    "support_score": 0.009233,
+    "confidence_score": 0.46473,
+    "lift_score": 4.667
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "finance",
+    "consequent_hashtag": "financialstability",
+    "support_score": 0.00371,
+    "confidence_score": 0.463918,
+    "lift_score": 81.562
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "globalhealth",
+    "consequent_hashtag": "healthforall",
+    "support_score": 0.009645,
+    "confidence_score": 0.462451,
+    "lift_score": 42.824
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "health",
+    "consequent_hashtag": "future",
+    "support_score": 0.019125,
+    "confidence_score": 0.461233,
+    "lift_score": 5.244
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investors",
+    "consequent_hashtag": "economy",
+    "support_score": 0.015333,
+    "confidence_score": 0.458128,
+    "lift_score": 4.601
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "markets",
+    "consequent_hashtag": "investing",
+    "support_score": 0.039568,
+    "confidence_score": 0.457143,
+    "lift_score": 10.028
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "kellyemedia",
+    "consequent_hashtag": "gender",
+    "support_score": 0.006265,
+    "confidence_score": 0.45509,
+    "lift_score": 39.434
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stocks",
+    "consequent_hashtag": "equities",
+    "support_score": 0.019289,
+    "confidence_score": 0.453488,
+    "lift_score": 19.577
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "covid",
+    "consequent_hashtag": "covid19",
+    "support_score": 0.008985,
+    "confidence_score": 0.452282,
+    "lift_score": 7.219
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "banks",
+    "consequent_hashtag": "financialservices",
+    "support_score": 0.004946,
+    "confidence_score": 0.447761,
+    "lift_score": 48.498
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "founder",
+    "consequent_hashtag": "startup",
+    "support_score": 0.009397,
+    "confidence_score": 0.447059,
+    "lift_score": 10.934
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "stocks",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.01896,
+    "confidence_score": 0.445736,
+    "lift_score": 16.741
+  },
+  {
+    "platform": "linkedin",
+    "antecedent_hashtag": "investing",
+    "consequent_hashtag": "bonds",
+    "support_score": 0.020279,
+    "confidence_score": 0.444846,
+    "lift_score": 16.707
+  }
+]

@@ -1,0 +1,1 @@
+"""FastAPI backend gateway for social media intelligence."""
